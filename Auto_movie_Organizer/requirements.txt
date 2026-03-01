@@ -1,0 +1,9 @@
+typer[all]>=0.9
+rich>=13.0
+pydantic>=2.0
+opencv-python-headless>=4.8
+ImageHash>=4.3
+yt-dlp>=2024.1
+webvtt-py>=0.5
+anthropic>=0.39
+Pillow>=10.0

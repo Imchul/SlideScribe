@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Output directories (generated content, not source)
+output/
+output_*/
+
+# Claude Code internal
+.claude/settings.local.json
+.claude/worktrees/
+
+# OS
+.DS_Store

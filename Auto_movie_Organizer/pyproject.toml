@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytsb"
+version = "0.1.0"
+description = "YouTube Slide Builder – slide capture + structured summary from seminar videos"
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]>=0.9",
+    "rich>=13.0",
+    "pydantic>=2.0",
+    "opencv-python-headless>=4.8",
+    "ImageHash>=4.3",
+    "yt-dlp>=2024.1",
+    "webvtt-py>=0.5",
+    "anthropic>=0.39",
+    "Pillow>=10.0",
+    "av>=12.0",              # PyAV: audio extraction without system ffmpeg
+    "faster-whisper>=1.0",   # Whisper speech-to-text (CPU-friendly)
+]
+
+[project.scripts]
+ytsb = "ytsb.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["ytsb*"]

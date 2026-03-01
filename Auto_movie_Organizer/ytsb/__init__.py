@@ -1,0 +1,3 @@
+"""YTSB – YouTube Slide Builder."""
+
+__version__ = "0.1.0"
